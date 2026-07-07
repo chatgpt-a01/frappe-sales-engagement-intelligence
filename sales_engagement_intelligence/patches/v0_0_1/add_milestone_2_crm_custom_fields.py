@@ -21,18 +21,17 @@ def execute():
     if frappe.db.exists('DocType', 'CRM Lead'):
         custom_fields['CRM Lead'] = [
             {
-                'fieldname': 'sei_section',
+                'fieldname': 'sei_tab',
                 'label': 'SEI',
-                'fieldtype': 'Section Break',
-                'insert_after': _insert_after('CRM Lead', 'status'),
-                'collapsible': 1,
+                'fieldtype': 'Tab Break',
+                'insert_after': _insert_after('CRM Lead', 'converted'),
             },
             {
                 'fieldname': 'sei_prospect',
                 'label': 'Prospect',
                 'fieldtype': 'Link',
                 'options': 'SEI Prospect',
-                'insert_after': 'sei_section',
+                'insert_after': 'sei_tab',
             },
             {
                 'fieldname': 'sei_source_arena',
@@ -58,18 +57,17 @@ def execute():
     if frappe.db.exists('DocType', 'CRM Deal'):
         custom_fields['CRM Deal'] = [
             {
-                'fieldname': 'sei_section',
+                'fieldname': 'sei_tab',
                 'label': 'SEI',
-                'fieldtype': 'Section Break',
-                'insert_after': _insert_after('CRM Deal', 'status'),
-                'collapsible': 1,
+                'fieldtype': 'Tab Break',
+                'insert_after': _insert_after('CRM Deal', 'gender'),
             },
             {
                 'fieldname': 'sei_prospect',
                 'label': 'Prospect',
                 'fieldtype': 'Link',
                 'options': 'SEI Prospect',
-                'insert_after': 'sei_section',
+                'insert_after': 'sei_tab',
             },
             {
                 'fieldname': 'sei_source_arena',

@@ -1,13 +1,12 @@
 [
  {
   "doctype": "Custom Field",
-  "name": "CRM Lead-sei_section",
+  "name": "CRM Lead-sei_tab",
   "dt": "CRM Lead",
-  "fieldname": "sei_section",
+  "fieldname": "sei_tab",
   "label": "SEI",
-  "fieldtype": "Section Break",
-  "insert_after": "status",
-  "collapsible": 1,
+  "fieldtype": "Tab Break",
+  "insert_after": "converted",
   "is_system_generated": 1
  },
  {
@@ -18,7 +17,7 @@
   "label": "Prospect",
   "fieldtype": "Link",
   "options": "SEI Prospect",
-  "insert_after": "sei_section",
+  "insert_after": "sei_tab",
   "is_system_generated": 1
  },
  {
@@ -54,13 +53,12 @@
  },
  {
   "doctype": "Custom Field",
-  "name": "CRM Deal-sei_section",
+  "name": "CRM Deal-sei_tab",
   "dt": "CRM Deal",
-  "fieldname": "sei_section",
+  "fieldname": "sei_tab",
   "label": "SEI",
-  "fieldtype": "Section Break",
-  "insert_after": "status",
-  "collapsible": 1,
+  "fieldtype": "Tab Break",
+  "insert_after": "gender",
   "is_system_generated": 1
  },
  {
@@ -71,7 +69,7 @@
   "label": "Prospect",
   "fieldtype": "Link",
   "options": "SEI Prospect",
-  "insert_after": "sei_section",
+  "insert_after": "sei_tab",
   "is_system_generated": 1
  },
  {
